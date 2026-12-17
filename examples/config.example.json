@@ -1,0 +1,39 @@
+{
+  "upstreams": {
+    "demo": {
+      "command": [
+        "python3",
+        "examples/servers/demo_server.py"
+      ],
+      "timeout": 10
+    }
+  },
+  "clients": {
+    "reader": {
+      "key_sha256": "REPLACE-WITH-SHA256-FROM-python3 -m mcpgw new-key",
+      "allow": [
+        "demo__echo",
+        "demo__add",
+        "demo__notes_search"
+      ],
+      "rate_per_minute": 30
+    },
+    "writer": {
+      "key_sha256": "REPLACE-WITH-OUTPUT-OF-python3 -m mcpgw new-key",
+      "allow": [
+        "demo__*"
+      ],
+      "deny": [
+        "demo__delete_*"
+      ],
+      "rate_per_minute": 60
+    }
+  },
+  "limits": {
+    "max_output_bytes": 100000,
+    "call_timeout_seconds": 5,
+    "redact_output": true
+  },
+  "pin_tools": true,
+  "audit_log": "audit.jsonl"
+}

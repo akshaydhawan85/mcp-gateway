@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+workspace/
+.DS_Store
+audit.jsonl
+pins.json
+config.json
