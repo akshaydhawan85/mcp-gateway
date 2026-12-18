@@ -10,3 +10,4 @@ workspace/
 audit.jsonl
 pins.json
 config.json
+*.pid

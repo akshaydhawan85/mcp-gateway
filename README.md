@@ -1,5 +1,7 @@
 # MCP Gateway
 
+[![ci](https://github.com/akshaydhawan85/mcp-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/akshaydhawan85/mcp-gateway/actions/workflows/ci.yml)
+
 **One endpoint in front of many [Model Context Protocol](https://modelcontextprotocol.io) servers, with the controls you want before an AI agent is allowed to call real tools:** who can call what, how often, with which arguments, and a record of everything that happened.
 
 - Pure Python **standard library**. Built only from the public MCP specification (JSON-RPC 2.0, `initialize`, `tools/list`, `tools/call`, Streamable HTTP).
